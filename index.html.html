@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oráculo Setenário</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- Ícones -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #0a0a0f, #000);
+    color: #fff;
+}
+
+/* FUNDO MÍSTICO ANIMADO */
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(212,175,55,0.06), transparent 60%);
+    animation: rotateBg 25s linear infinite;
+}
+
+@keyframes rotateBg {
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+/* HERO */
+.hero img {
+    max-width: 500px;
+    margin-top: 20px;
+    filter: drop-shadow(0 0 25px rgba(212,175,55,0.6));
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%,100% {transform: translateY(0);}
+    50% {transform: translateY(-10px);}
+}
+
+h1 {
+    font-size: 46px;
+    color: #d4af37;
+}
+
+.subtitle {
+    font-size: 20px;
+    opacity: 0.85;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* BOTÕES */
+.btn {
+    display: inline-block;
+    padding: 16px 32px;
+    margin: 10px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.hotmart {
+    background: linear-gradient(45deg, #ff6a00, #ffae00);
+}
+
+.mercado {
+    background: linear-gradient(45deg, #00aaff, #0077ff);
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(212,175,55,0.5);
+}
+
+/* CARDS */
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    margin: 15px;
+    border-radius: 15px;
+    display: inline-block;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(212,175,55,0.3);
+}
+
+/* PREÇO */
+.price {
+    font-size: 42px;
+    color: #d4af37;
+    margin: 20px 0;
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size: 28px;
+    color: white;
+    text-decoration: none;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.whatsapp:hover {
+    transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HERO -->
+<div class="hero">
+    <h1>🔮 Oráculo Setenário</h1>
+    <p class="subtitle">
+        Um sistema premium de Tarot que revela os 7 pilares da sua vida com profundidade e precisão.
+    </p>
+
+    <!-- SUA CAPA -->
+    <img src="https://i.ibb.co/S4bCtk0D/Capas-Audiobooks-1.png" alt="Oráculo Setenário">
+</div>
+
+<!-- CTA -->
+<div>
+    <a href="https://go.hotmart.com/X105294627J" class="btn hotmart">🔥 Comprar Agora</a>
+    <a href="https://mpago.la/1ui7wFE" class="btn mercado">💳 Mercado Pago</a>
+</div>
+
+<!-- BENEFÍCIOS -->
+<h2>✨ O que você vai acessar</h2>
+
+<div>
+    <div class="card">Corpo físico</div>
+    <div class="card">Mental / emocional</div>
+    <div class="card">Profissional</div>
+    <div class="card">Espiritual</div>
+    <div class="card">Relacionamentos</div>
+    <div class="card">Guia interior</div>
+    <div class="card">Sombra</div>
+</div>
+
+<!-- PREÇO -->
+<h2>🔥 Acesso Premium</h2>
+
+<div class="price">R$ 497</div>
+
+<p>
+💎 Pagamento único<br>
+♾️ Acesso vitalício<br>
+🚀 <strong>Atualizações gratuitas para sempre</strong>
+</p>
+
+<!-- CTA FINAL -->
+<div>
+    <a href="https://go.hotmart.com/X105294627J" class="btn hotmart">Quero acessar agora</a>
+</div>
+
+</div>
+
+<!-- WHATSAPP REAL -->
+<a href="https://wa.me/559295041954" class="whatsapp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
